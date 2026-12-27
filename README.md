@@ -1,4 +1,4 @@
-# One More Episode
+# OneMoreEpisode
 
 A sleek, lightweight media center for movie and TV files on your own PC. It tracks what you've watched and where you left off; VLC does the playing.
 

@@ -7,8 +7,8 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <UseWPF>true</UseWPF>
     <AssemblyName>OneMoreEpisode</AssemblyName>
-    <AssemblyTitle>One More Episode</AssemblyTitle>
-    <Product>One More Episode</Product>
+    <AssemblyTitle>OneMoreEpisode</AssemblyTitle>
+    <Product>OneMoreEpisode</Product>
     <ApplicationIcon>AppIcon.ico</ApplicationIcon>
   </PropertyGroup>
 
